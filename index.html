@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mental Health Support</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌿 Mental Health Support for Students</h1>
+    <p>You are not alone. Share your feelings here ❤️</p>
+    <button onclick="toggleTheme()">Toggle Dark Mode</button>
+  </header>
+
+  <main>
+    <!-- Mood Tracker -->
+    <section id="moodTracker">
+      <h2>How are you feeling today?</h2>
+      <div class="mood-options">
+        <span onclick="trackMood('😃')">😃</span>
+        <span onclick="trackMood('😐')">😐</span>
+        <span onclick="trackMood('😔')">😔</span>
+        <span onclick="trackMood('😢')">😢</span>
+      </div>
+      <p id="moodFeedback"></p>
+      <p id="moodSuggestion"></p>
+    </section>
+
+    <!-- Daily Tips Carousel -->
+    <section id="tips">
+      <h2>📝 Daily Mental Health Tips</h2>
+      <p id="dailyTip">Take a 5 min break every hour.</p>
+      <button onclick="nextTip()">Next Tip</button>
+    </section>
+    
+
+    <!-- Quote of the Day -->
+    <section id="quote">
+      <h2>💡 Daily Motivation</h2>
+      <p id="dailyQuote">“Believe you can and you're halfway there.”</p>
+      <button onclick="newQuote()">Get New Quote</button>
+    </section>
+
+    <!-- Anonymous Posts -->
+    <section id="share">
+      <h2>💬 Share Your Thoughts (Anonymous)</h2>
+      <textarea id="message" placeholder="Write your feelings..."></textarea>
+      <button onclick="saveMessage()">Share</button>
+    </section>
+
+    <section id="posts">
+      <h2>Community Posts</h2>
+      <div id="postList"></div>
+    </section>
+
+    <!-- Mental Health Resources -->
+    <section id="resources">
+      <h2>🔗 Mental Health Resources</h2>
+      <ul>
+        <li><a href="https://www.mentalhealth.gov/" target="_blank">MentalHealth.gov</a></li>
+        <li><a href="https://www.nimh.nih.gov/health/topics" target="_blank">NIMH Topics</a></li>
+        <li><a href="tel:+911234567890">Helpline Number: +91 1234567890</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ for Students' Mental Health</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
